@@ -2,13 +2,14 @@ import * as fs from 'fs/promises';
 import * as path from 'path';
 import { Parser } from '@accordproject/concerto-cto';
 import { Json as JsonParsers } from '@stoplight/spectral-parsers';
-import { Spectral, Document, IRuleResult, RulesetDefinition } from '@stoplight/spectral-core';
+import { Spectral, Document } from '@stoplight/spectral-core';
+import type { IRuleResult, RulesetDefinition } from '@stoplight/spectral-core';
 
 /**
  * Tests the Concerto linter's default ruleset.
- * @param {RulesetDefinition} [ruleset] - Optional ruleset to apply for testing.
+ * @param {RulesetDefinition} ruleset - Ruleset to apply for testing.
  * @param {string} modelFile - The model (CTO string) to be linted.
- Note: No external dependency resolution is performed.
+ * Note: No external dependency resolution is performed.
  * @returns {Promise<IRuleResult[]>} A promise that resolves to an array of linting results.
  * @throws {Error} If a critical processing failure occurs during linting.
  */

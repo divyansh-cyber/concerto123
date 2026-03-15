@@ -101,6 +101,40 @@ To explicitly specify the default ruleset:
 const results = await lintModel(modelText, { ruleset: 'default' });
 ```
 
+## Development and Testing
+
+For contributors working on this package, tests are written in TypeScript and executed with Jest (`ts-jest`).
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run lint + TypeScript checks (including `test/**/*.ts`) + Jest tests:
+
+```bash
+npm test
+```
+
+Run only TypeScript checks:
+
+```bash
+npm run typecheck
+```
+
+Run tests in watch mode:
+
+```bash
+npm run test:watch
+```
+
+The production build still compiles `src/**/*.ts` only, and outputs artifacts to `dist/`:
+
+```bash
+npm run build
+```
+
 ## Customization
 
 To create your own ruleset that fits your project needs, you can either extend the default ruleset, or create an entirely new ruleset from scratch.
